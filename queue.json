@@ -1676,8 +1676,8 @@
       "body": "①できたこと\n②できなかったこと\n③その理由\n④来年やめること"
     },
     "due": "2026-11-30T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0b85eec2c05b6cf4bba7d9"
   },
   {
     "id": "202612010730",
@@ -1685,8 +1685,8 @@
     "text": "12月は予定が一気に増えます。\nやらないことを先に決めるのも時短です。AIに「手放せそうなタスク」を探してもらいましょう。",
     "card": null,
     "due": "2026-12-01T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0b85ee5e276ead9feea3fe"
   },
   {
     "id": "202612011215",
@@ -1697,8 +1697,8 @@
       "body": "「私の今月のタスク一覧です。やめる・誰かに頼む・後回しにできるものを、理由つきで仕分けして」"
     },
     "due": "2026-12-01T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0b85ef5d4376bde3f57994"
   },
   {
     "id": "202612011900",
@@ -1706,8 +1706,8 @@
     "text": "年末に向けて、いちばん増えそうなのはどれですか？\n\n1. 仕事の締め切り\n2. 飲み会や集まり\n3. 買い物・準備\n4. 家の用事\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-01T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0b85ef5e276ead9feea42a"
   },
   {
     "id": "202612012145",
