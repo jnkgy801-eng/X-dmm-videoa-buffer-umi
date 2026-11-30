@@ -1718,8 +1718,8 @@
       "body": "①全部書き出す\n②今月やらないことを決める\n③1日の上限を3つにする\n④余白の時間を残す"
     },
     "due": "2026-12-01T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0ce010f3fb6202568d3d44"
   },
   {
     "id": "202612020730",
@@ -1727,8 +1727,8 @@
     "text": "忘年会の幹事は、お店選びの条件整理をAIに任せると楽です。\n人数・予算・場所・苦手な食べ物を伝えるだけで、確認項目が整います。",
     "card": null,
     "due": "2026-12-02T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0ce0113e3c7401220bd003"
   },
   {
     "id": "202612021215",
@@ -1739,8 +1739,8 @@
       "body": "「忘年会の案内文を作って。日時は〇〇、場所は□□、会費は△△円、出欠の返事は〇日まで。丁寧で短く」"
     },
     "due": "2026-12-02T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0ce01129c771e720fd9318"
   },
   {
     "id": "202612021900",
@@ -1748,8 +1748,8 @@
     "text": "忘年会などの集まりは、今年どのくらい参加予定ですか？\n\n1. 0回\n2. 1〜2回\n3. 3〜4回\n4. 5回以上\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-02T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0ce0113e3c7401220bd057"
   },
   {
     "id": "202612022145",
