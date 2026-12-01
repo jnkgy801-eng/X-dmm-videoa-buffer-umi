@@ -1760,8 +1760,8 @@
       "body": "①人数の目安\n②予算\n③場所とアクセス\n④苦手な食べ物の確認"
     },
     "due": "2026-12-02T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0e977329cd78e84c5bf647"
   },
   {
     "id": "202612030730",
@@ -1769,8 +1769,8 @@
     "text": "年賀状や挨拶文の「ひとこと」に悩んだら、相手との関係を3行で伝えて、AIに候補を出してもらうのがおすすめです。\n選ぶだけなので気楽です。",
     "card": null,
     "due": "2026-12-03T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0e97737fc55e7fa22d6c7f"
   },
   {
     "id": "202612031215",
@@ -1781,8 +1781,8 @@
       "body": "「年賀状に添える一言を5案作って。相手は〇〇（関係）で、最近は□□の話をしました。堅すぎず温かい文面で」"
     },
     "due": "2026-12-03T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0e977411bcced234c70cf5"
   },
   {
     "id": "202612031900",
@@ -1790,8 +1790,8 @@
     "text": "年賀状は出しますか？\n\n1. 毎年出す\n2. 今年は出す\n3. メッセージアプリで済ませる\n4. 出さない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-03T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0e977411bcced234c70d35"
   },
   {
     "id": "202612032145",
@@ -1802,8 +1802,8 @@
       "body": "①相手との関係を書く\n②最近の出来事を1つ入れる\n③相手を気づかう一言\n④来年への前向きな言葉"
     },
     "due": "2026-12-03T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b0e977429cd78e84c5bf6c2"
   },
   {
     "id": "202612040730",
