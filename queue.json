@@ -1811,8 +1811,8 @@
     "text": "資料の見直しは、AIに「初めて読む人として、分かりにくい点を5つ挙げて」と頼むと効果的です。\n自分では気づけない抜けが見つかります。",
     "card": null,
     "due": "2026-12-04T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1049513097a93657276c8b"
   },
   {
     "id": "202612041215",
@@ -1823,8 +1823,8 @@
       "body": "「次の資料を、初めて読む人の目線で読んで。分かりにくい点を5つ、改善案つきで挙げて」"
     },
     "due": "2026-12-04T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b104951586b64286cbd8b0f"
   },
   {
     "id": "202612041900",
@@ -1832,8 +1832,8 @@
     "text": "資料を人に見せる前、見直しにどれくらい時間をかけますか？\n\n1. 見直さない\n2. 5分ほど\n3. 15分ほど\n4. 30分以上\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-04T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b104952b35ca5c55b2004ca"
   },
   {
     "id": "202612042145",
@@ -1844,8 +1844,8 @@
       "body": "①誤字や言い回し\n②話の順番\n③抜けている情報\n④読み手の疑問"
     },
     "due": "2026-12-04T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1049528ed48685f84136c0"
   },
   {
     "id": "202612050730",
@@ -1853,8 +1853,8 @@
     "text": "習慣づくりは、自分の1日の流れをAIに伝えて「無理のない時間帯」を探してもらうと続けやすくなります。",
     "card": null,
     "due": "2026-12-05T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b104953586b64286cbd8ba9"
   },
   {
     "id": "202612051215",
@@ -1865,8 +1865,8 @@
       "body": "「平日の私の1日の流れは〇〇です。10分でできる習慣を1つ入れるなら、どの時間帯が無理なく続くか、理由つきで3案出して」"
     },
     "due": "2026-12-05T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b104953dfe8ae83e7a38f05"
   },
   {
     "id": "202612051900",
