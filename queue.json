@@ -1874,8 +1874,8 @@
     "text": "新しい習慣を続けるのは得意ですか？\n\n1. 得意\n2. 三日坊主になりがち\n3. 始めるのが苦手\n4. 続けたいことがない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-05T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b11d737f5181b764b4e1c62"
   },
   {
     "id": "202612052145",
@@ -1886,8 +1886,8 @@
       "body": "①10分以内で終わるものにする\n②すでにある習慣の後に付ける\n③できた日に印を付ける\n④休んだ翌日に戻す"
     },
     "due": "2026-12-05T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b11d7383cf01cc43cb5b6f0"
   },
   {
     "id": "202612060730",
@@ -1895,8 +1895,8 @@
     "text": "日曜は家計の見直しにも向いています。\n支出の項目をAIに貼って、カテゴリ分けを頼むと整理が楽になります。口座番号などは必ず伏せてください。",
     "card": null,
     "due": "2026-12-06T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b11d738359f13dc958a0e98"
   },
   {
     "id": "202612061215",
@@ -1907,8 +1907,8 @@
       "body": "「次の支出を、食費・日用品・交際費・その他に分けて。多い項目の見直しポイントも2つ挙げて」"
     },
     "due": "2026-12-06T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b11d7383cf01cc43cb5b724"
   },
   {
     "id": "202612061900",
