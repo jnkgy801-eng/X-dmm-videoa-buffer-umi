@@ -1916,8 +1916,8 @@
     "text": "家計の見直しは、どのくらいの頻度でしていますか？\n\n1. 毎週\n2. 毎月\n3. 年に数回\n4. していない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-06T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b12970dd2344030d8ccf654"
   },
   {
     "id": "202612062145",
@@ -1928,8 +1928,8 @@
       "body": "①1か月分の支出を集める\n②カテゴリに分ける\n③多い項目を1つだけ選ぶ\n④来月の上限を決める"
     },
     "due": "2026-12-06T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b12970e12ffb28ae13b8944"
   },
   {
     "id": "202612070730",
@@ -1937,8 +1937,8 @@
     "text": "月曜の朝は、「今日いちばん大事なこと1つ」をAIと決めることから始めると、ぶれにくくなります。\n予定を貼って「最優先を1つ選んで」と頼むだけです。",
     "card": null,
     "due": "2026-12-07T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b12970ea70c372f940b42c4"
   },
   {
     "id": "202612071215",
