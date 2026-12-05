@@ -1949,8 +1949,8 @@
       "body": "「今日の予定とやることを貼ります。絶対に終わらせたいことを1つだけ選んで、理由と進め方を3ステップで教えて」"
     },
     "due": "2026-12-07T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b137b84a9e9f3efc0f5bf9f"
   },
   {
     "id": "202612071900",
@@ -1958,8 +1958,8 @@
     "text": "月曜の朝、最初にやることは何ですか？\n\n1. メールチェック\n2. 予定の確認\n3. 会議の準備\n4. 決まっていない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-07T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b137b84791eaf0af245c22f"
   },
   {
     "id": "202612072145",
