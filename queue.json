@@ -1970,8 +1970,8 @@
       "body": "①今日の予定を確認\n②最優先を1つ決める\n③細かい用事は後回しにする\n④午前中に最優先を始める"
     },
     "due": "2026-12-07T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b14c3d3917a597feb7bf8cd"
   },
   {
     "id": "202612080730",
@@ -1979,8 +1979,8 @@
     "text": "AIに「今の説明で足りない情報は？」と聞き返してもらう使い方、試してみてください。\n依頼する前に、足りない前提を自分で埋められます。",
     "card": null,
     "due": "2026-12-08T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b14c3d36f7991d6c5033e7c"
   },
   {
     "id": "202612081215",
@@ -1991,8 +1991,8 @@
       "body": "「これから〇〇について相談します。答える前に、必要な情報を5つ質問して。私が答えてから提案をお願い」"
     },
     "due": "2026-12-08T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b14c3d48f3fff7d72ad6cd8"
   },
   {
     "id": "202612081900",
@@ -2000,8 +2000,8 @@
     "text": "AIから質問されると、どう感じますか？\n\n1. 助かる\n2. 少し面倒\n3. 考えが整理される\n4. あまり経験がない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-08T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b14c3d4b4760ec00e37b9fd"
   },
   {
     "id": "202612082145",
