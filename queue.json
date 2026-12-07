@@ -2012,8 +2012,8 @@
       "body": "①目的を先に伝える\n②今の状況を1行で書く\n③制約を挙げる\n④「足りない情報は？」と聞く"
     },
     "due": "2026-12-08T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1617d0c706e62d5621c008"
   },
   {
     "id": "202612090730",
@@ -2021,8 +2021,8 @@
     "text": "英語の勉強には、AIとの会話練習が向いています。\n間違いを指摘してもらえるので、恥ずかしさもなく、何度でも練習できます。",
     "card": null,
     "due": "2026-12-09T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1617d0c54b0ff2c976114d"
   },
   {
     "id": "202612091215",
@@ -2033,8 +2033,8 @@
       "body": "「あなたは英会話の先生です。カフェでの会話を簡単な英語で始めて。私の返事の間違いは、会話のあとでまとめて教えて」"
     },
     "due": "2026-12-09T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1617d0214dac02092db302"
   },
   {
     "id": "202612091900",
@@ -2042,8 +2042,8 @@
     "text": "英語を話す機会はありますか？\n\n1. 仕事である\n2. 旅行である\n3. ほとんどない\n4. 練習したい\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-09T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1617d1c54b0ff2c9761412"
   },
   {
     "id": "202612092145",
