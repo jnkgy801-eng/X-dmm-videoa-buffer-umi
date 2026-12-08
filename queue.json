@@ -2054,8 +2054,8 @@
       "body": "①場面を決める\n②簡単な英語で会話する\n③間違いをあとで確認\n④使えた表現を書き留める"
     },
     "due": "2026-12-09T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b17ab10ee2d0d48821cf877"
   },
   {
     "id": "202612100730",
@@ -2063,8 +2063,8 @@
     "text": "会議や動画の内容は、共有してよい範囲の文字起こしをAIに貼って「要点を3つ」と頼むと、聞き逃しの不安が減ります。",
     "card": null,
     "due": "2026-12-10T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b17ab11ee2d0d48821cfb23"
   },
   {
     "id": "202612101215",
@@ -2075,8 +2075,8 @@
       "body": "「次の文字起こしから、重要な点を3つ、決まったことと宿題に分けて整理して」"
     },
     "due": "2026-12-10T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b17ab11ee2d0d48821cfbb7"
   },
   {
     "id": "202612101900",
@@ -2084,8 +2084,8 @@
     "text": "会議や動画の内容を、あとで見返すことはありますか？\n\n1. よく見返す\n2. たまに見返す\n3. ほとんどない\n4. そもそも記録しない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-10T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b17ab147206e7ff6211d178"
   },
   {
     "id": "202612102145",
@@ -2096,8 +2096,8 @@
       "body": "①個人情報や機密を伏せる\n②社内ルールを確認する\n③共有OKの範囲だけ貼る\n④結果は自分で確認する"
     },
     "due": "2026-12-10T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b17ab17ee2d0d48821d0874"
   },
   {
     "id": "202612110730",
