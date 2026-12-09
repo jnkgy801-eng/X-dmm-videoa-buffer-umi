@@ -2105,8 +2105,8 @@
     "text": "疲れた日の夜は、AIに「30分でできる、体に負担の少ない過ごし方を3つ」と聞くのも1つの手です。\n準備なしでできるものを指定します。",
     "card": null,
     "due": "2026-12-11T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b18e59694ff62185643ab24"
   },
   {
     "id": "202612111215",
@@ -2117,8 +2117,8 @@
       "body": "「今日はとても疲れています。30分でできて体に負担の少ない夜の過ごし方を、準備なしでできるものだけ3案出して」"
     },
     "due": "2026-12-11T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b18e59794ff62185643ace5"
   },
   {
     "id": "202612111900",
@@ -2126,8 +2126,8 @@
     "text": "金曜の夜、どう過ごすことが多いですか？\n\n1. 家でのんびり\n2. 外食や飲み会\n3. 趣味に使う\n4. まだ仕事をしている\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-11T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b18e5976c8b830c75002842"
   },
   {
     "id": "202612112145",
@@ -2138,8 +2138,8 @@
       "body": "①新しいことはやらない\n②スマホを見る時間を決める\n③温かい飲み物を用意する\n④早めに布団に入る"
     },
     "due": "2026-12-11T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b18e598ee4647a4ea5ecdc7"
   },
   {
     "id": "202612120730",
