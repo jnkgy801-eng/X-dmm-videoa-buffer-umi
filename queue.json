@@ -2147,8 +2147,8 @@
     "text": "年末の大掃除は、場所ごとの順番と所要時間をAIに表にしてもらうと計画が立ちやすくなります。\n「毎日15分」に分けるプランも作れます。",
     "card": null,
     "due": "2026-12-12T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1a6dcb9e60d6d5f6937a97"
   },
   {
     "id": "202612121215",
@@ -2159,8 +2159,8 @@
       "body": "「大掃除を12月25日まで毎日15分で終わらせる計画を作って。キッチン・洗面所・玄関・リビングを含めて、日ごとの表で」"
     },
     "due": "2026-12-12T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1a6dcbededef7c06ef18c1"
   },
   {
     "id": "202612121900",
@@ -2168,8 +2168,8 @@
     "text": "大掃除は、いつもどうしていますか？\n\n1. 年末にまとめて\n2. 少しずつ進める\n3. 家族や業者と\n4. ほとんどしない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-12T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1a6dcbf8bdb4a1b1c64502"
   },
   {
     "id": "202612122145",
@@ -2180,8 +2180,8 @@
       "body": "①場所を細かく分ける\n②1日15分で区切る\n③上から下へ掃除する\n④終わった所に印を付ける"
     },
     "due": "2026-12-12T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1a6dccededef7c06ef18c9"
   },
   {
     "id": "202612130730",
