@@ -2189,8 +2189,8 @@
     "text": "日曜は、最近のインプットをAIに整理してもらうのに向いています。\n読んだ本のメモを貼って「次に学ぶと良いテーマ」を聞いてみてください。",
     "card": null,
     "due": "2026-12-13T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1bd527e028284d39954272"
   },
   {
     "id": "202612131215",
@@ -2201,8 +2201,8 @@
       "body": "「最近読んだ本や記事は〇〇です。そこから興味が広がるテーマを3つ挙げて、初心者向けの入口を1つずつ教えて」"
     },
     "due": "2026-12-13T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1bd5281a689bed661173f6"
   },
   {
     "id": "202612131900",
@@ -2210,8 +2210,8 @@
     "text": "最近のインプットは、どれが多いですか？\n\n1. 本\n2. 記事・ニュース\n3. 動画\n4. ほとんどしていない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-13T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1bd528f8c544e6cf4fe78f"
   },
   {
     "id": "202612132145",
@@ -2222,8 +2222,8 @@
       "body": "①読んだら3行でメモ\n②AIに質問して深掘り\n③自分の言葉で説明する\n④1週間後に見返す"
     },
     "due": "2026-12-13T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1bd529baead1aa1bfcf3ac"
   },
   {
     "id": "202612140730",
@@ -2231,8 +2231,8 @@
     "text": "年末のあいさつ文は、AIに骨組みだけ作ってもらい、最後の1文を自分の言葉にすると、手早くて温かい文面になります。",
     "card": null,
     "due": "2026-12-14T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1bd5297b7f7683b5f63a18"
   },
   {
     "id": "202612141215",
