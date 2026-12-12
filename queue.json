@@ -2243,8 +2243,8 @@
       "body": "「取引先に送る年末のあいさつを150字程度で作って。今年のお礼と、来年もよろしくお願いする気持ちを入れて」"
     },
     "due": "2026-12-14T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1d27e3eb81417f3702f68d"
   },
   {
     "id": "202612141900",
@@ -2252,8 +2252,8 @@
     "text": "年末のあいさつは、誰に送りますか？\n\n1. 取引先\n2. 職場の人\n3. 友人\n4. 特に送らない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-14T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1d27e4669944ad5fcac229"
   },
   {
     "id": "202612142145",
@@ -2264,8 +2264,8 @@
       "body": "①季節のひとこと\n②今年のお礼\n③来年へのお願い\n④相手を気づかう一言"
     },
     "due": "2026-12-14T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1d27e4bc9ba00e325e9c8f"
   },
   {
     "id": "202612150730",
@@ -2273,8 +2273,8 @@
     "text": "冬の食事は、食べたものをAIに貼って偏りを整理してもらうと、足すものが見えてきます。\nただし医療的な判断は医師にお任せください。",
     "card": null,
     "due": "2026-12-15T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1d27e5f30f22d706be983d"
   },
   {
     "id": "202612151215",
