@@ -2285,8 +2285,8 @@
       "body": "「今週食べたものは〇〇です。偏りがありそうな点を3つ挙げて、無理なく足せるメニューを提案して。医療的な判断はしないで」"
     },
     "due": "2026-12-15T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1e5ea274fb133409407376"
   },
   {
     "id": "202612151900",
@@ -2294,8 +2294,8 @@
     "text": "平日の食事で、困りごとはどれですか？\n\n1. 時間がない\n2. メニューが偏る\n3. 外食が多い\n4. 特にない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-15T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1e5ea64e5641fbccafe664"
   },
   {
     "id": "202612152145",
@@ -2306,8 +2306,8 @@
       "body": "①朝に温かい飲み物\n②野菜を1品足す\n③買い置きを決めておく\n④食べすぎた翌日に整える"
     },
     "due": "2026-12-15T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1e5ea974fb133409408e30"
   },
   {
     "id": "202612160730",
