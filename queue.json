@@ -2315,8 +2315,8 @@
     "text": "同じ質問でも、聞き方を少し変えるだけで答えが大きく変わります。\n納得できないときは、条件を1つ変えて聞き直してみてください。",
     "card": null,
     "due": "2026-12-16T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1fb5fa4273eb7035c965c0"
   },
   {
     "id": "202612161215",
@@ -2327,8 +2327,8 @@
       "body": "「今の回答とは違う視点で、もう3案出して。それぞれ、最初の案より優れている点と弱い点も教えて」"
     },
     "due": "2026-12-16T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1fb5fb02938d1f48d19f18"
   },
   {
     "id": "202612161900",
@@ -2336,8 +2336,8 @@
     "text": "AIの答えに満足できなかったとき、どうしますか？\n\n1. そのまま使う\n2. 聞き直す\n3. 自分で調べる\n4. あきらめる\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-16T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1fb5fb02938d1f48d19f1b"
   },
   {
     "id": "202612162145",
@@ -2348,8 +2348,8 @@
       "body": "①条件を1つ変える\n②例を渡す\n③出力形式を指定する\n④別の視点を求める"
     },
     "due": "2026-12-16T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b1fb5fc4273eb7035c965c5"
   },
   {
     "id": "202612170730",
