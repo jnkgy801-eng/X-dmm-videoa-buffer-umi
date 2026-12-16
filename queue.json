@@ -2420,8 +2420,8 @@
     "text": "年内にやり残していることはありますか？\n\n1. 仕事の整理\n2. 家の片付け\n3. 連絡や挨拶\n4. 特にない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-18T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b225980c0f145991444bd96"
   },
   {
     "id": "202612182145",
@@ -2432,8 +2432,8 @@
       "body": "①全部書き出す\n②必須だけに丸を付ける\n③日付を入れる\n④来年に回すことを決める"
     },
     "due": "2026-12-18T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b225981529d146d6298ca09"
   },
   {
     "id": "202612190730",
