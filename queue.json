@@ -2441,8 +2441,8 @@
     "text": "贈り物選びは、相手の好みと予算を伝えて候補を出してもらうのが近道です。\n決める前に、お店のページで実際の商品や価格を確認しましょう。",
     "card": null,
     "due": "2026-12-19T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b233e5fb6be098f59493e08"
   },
   {
     "id": "202612191215",
@@ -2453,8 +2453,8 @@
       "body": "「予算〇円で、〇〇な人に贈るプレゼントの候補を5つ、理由つきで出して。相手の好きなことは□□です」"
     },
     "due": "2026-12-19T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b233e5f9d055cc19db5b44f"
   },
   {
     "id": "202612191900",
@@ -2462,8 +2462,8 @@
     "text": "贈り物を選ぶとき、いちばん悩むのは？\n\n1. 何を贈るか\n2. 予算\n3. 渡すタイミング\n4. 相手の好み\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-19T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b233e60b6be098f59493e09"
   },
   {
     "id": "202612192145",
