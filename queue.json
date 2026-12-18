@@ -2474,8 +2474,8 @@
       "body": "①相手の好みと生活\n②予算の上限\n③実用品か消えものか\n④渡しやすい大きさ"
     },
     "due": "2026-12-19T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b247ba19ad967ec1edd5548"
   },
   {
     "id": "202612200730",
@@ -2483,8 +2483,8 @@
     "text": "年末年始の予定は、家族や友人との日程調整が意外と大変です。\n候補日を貼って「連絡文を作って」と頼むと、やり取りの手間が減ります。",
     "card": null,
     "due": "2026-12-20T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b247ba151188606e600e6ce"
   },
   {
     "id": "202612201215",
@@ -2495,8 +2495,8 @@
       "body": "「年末年始に集まりたいです。候補日は〇〇と△△です。参加者に送る、返事をもらいやすい短い連絡文を作って」"
     },
     "due": "2026-12-20T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b247ba19ad967ec1edd556d"
   },
   {
     "id": "202612201900",
@@ -2504,8 +2504,8 @@
     "text": "年末年始は、どう過ごす予定ですか？\n\n1. 帰省する\n2. 家でゆっくり\n3. 旅行に行く\n4. 仕事がある\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-20T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b247ba24487d8c9690da8e6"
   },
   {
     "id": "202612202145",
