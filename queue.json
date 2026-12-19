@@ -2516,8 +2516,8 @@
       "body": "①候補日を3つ出す\n②返事の期限を決める\n③連絡先を1か所にまとめる\n④決まったらすぐ共有する"
     },
     "due": "2026-12-20T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b25cb642b6ec5ec494a1485"
   },
   {
     "id": "202612210730",
@@ -2525,8 +2525,8 @@
     "text": "新年の目標は、AIと「小さく分ける」練習をしておくと続きます。\n大きな目標を、週1回でできる行動に変えるだけで、動きやすくなります。",
     "card": null,
     "due": "2026-12-21T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b25cb656bf2cf66f5e1e501"
   },
   {
     "id": "202612211215",
@@ -2537,8 +2537,8 @@
       "body": "「来年の目標は〇〇です。月ごと、週ごとにできる小さな行動に分解して。最初の1週間は特に簡単にして」"
     },
     "due": "2026-12-21T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b25cb660f5247b3d59ec665"
   },
   {
     "id": "202612211900",
@@ -2546,8 +2546,8 @@
     "text": "来年の目標は、決まっていますか？\n\n1. 決まっている\n2. いくつか候補がある\n3. まだ考え中\n4. 立てない\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-21T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b25cb6647b676a5063b1173"
   },
   {
     "id": "202612212145",
