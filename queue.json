@@ -2558,8 +2558,8 @@
       "body": "①目標は1つか2つ\n②週1回でできる行動にする\n③始める日を決める\n④月に1回見直す"
     },
     "due": "2026-12-21T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b2717368853afb10bf46448"
   },
   {
     "id": "202612220730",
@@ -2567,8 +2567,8 @@
     "text": "1年の終わりが近づく今、「今年やってよかったこと」を3つ書き出してみてください。\nAIに頼むと「もっとあるはず」と引き出してくれます。",
     "card": null,
     "due": "2026-12-22T07:30",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b2717368853afb10bf46449"
   },
   {
     "id": "202612221215",
@@ -2579,8 +2579,8 @@
       "body": "「今年あったことを話します。質問しながら、よかったことを5つ見つけて。最後に来年も続けたい習慣を1つ選んで」"
     },
     "due": "2026-12-22T12:15",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b271736425e7504c46a0137"
   },
   {
     "id": "202612221900",
@@ -2588,8 +2588,8 @@
     "text": "今年、いちばん自分を褒めたいことは？\n\n1. 仕事の成果\n2. 新しい挑戦\n3. 続けた習慣\n4. 無事に過ごしたこと\n\n番号で教えてください。",
     "card": null,
     "due": "2026-12-22T19:00",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b271737cdca2b4c2a480fb3"
   },
   {
     "id": "202612222145",
