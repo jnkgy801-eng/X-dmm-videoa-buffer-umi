@@ -2600,7 +2600,7 @@
       "body": "①今年うれしかったことは？\n②頑張ったことは？\n③来年も続けたいことは？\n④手放したいことは？"
     },
     "due": "2026-12-22T21:45",
-    "status": "pending",
-    "buffer_post_id": null
+    "status": "scheduled",
+    "buffer_post_id": "6b286ff71ade8fa540d31de4"
   }
 ]
