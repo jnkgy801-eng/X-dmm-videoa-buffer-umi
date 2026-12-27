@@ -44,8 +44,8 @@ SIZE = 1080
 ORANGE = (255, 176, 0)
 
 # 投稿本文。必要に応じて書き換えてください。
-POST_TEMPLATE = ('【{theme}選手権】\n返信で参加してね！\n'
-                 '自分で撮った・作ったものを投稿してください\n{hashtag}')
+POST_TEMPLATE = ('【{theme}選手権】\nリプライで参加してね！\n'
+                 '皆の投稿が全人類の男性への希望\n{hashtag}')
 
 
 # ---------- 共通 ----------
@@ -119,8 +119,8 @@ def make_image(theme_text, path):
     d.text(((SIZE - w2) / 2, 555), '選手権', font=f2, fill='black')
 
     f3 = find_font(54)
-    w3 = d.textlength('※画像・動画・文章OK', font=f3)
-    d.text(((SIZE - w3) / 2, 830), '※画像・動画・文章OK', font=f3, fill='white')
+    w3 = d.textlength('※画像・動画', font=f3)
+    d.text(((SIZE - w3) / 2, 830), '※画像・動画', font=f3, fill='white')
     img.save(path)
 
 
@@ -189,7 +189,7 @@ def cmd_post():
         print('❌ pending.json がありません。先に generate を実行してください。')
         sys.exit(1)
     data = load_json(LIST_FILE, {})
-    text1 = POST_TEMPLATE.format(theme=pending['theme'], hashtag=data.get('hashtag', '#お題選手権'))
+    text1 = POST_TEMPLATE.format(theme=pending['theme'], hashtag=data.get('hashtag', '#選手権'))
 
     if os.environ.get('DRY_RUN', 'false').lower() == 'true':
         print('🧪 DRY_RUN: Bufferへは送信しません')
